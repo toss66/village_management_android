@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_dark">#2E7D32</color>
+    <color name="text_dark">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_error">#ff4444</color>
+    <color name="text_gray">#6d6d6d</color>
+    <color name="background_gray">#f5f5f5</color>
+    <color name="background_white">#ffffff</color>
+    <color name="border_light">#f0f0f0</color>
+    <color name="border_gray">#e0e0e0</color>
+    <color name="input_background">#fafafa</color>
+    <color name="clear_btn_bg">#f0f0f0</color>
+    <color name="form_section_bg">#87CEEB</color>
+    <color name="form_input_bg">#B0E0E6</color>
+    <color name="action_item_bg">#f8f9fa</color>
+    <color name="action_item_pressed">#e9ecef</color>
+    <color name="toggle_btn_bg">#33FFFFFF</color>
+    <color name="footer_text_color">#B3FFFFFF</color>
+    <color name="avatar_gradient_start">#4CAF50</color>
+    <color name="avatar_gradient_end">#2E7D32</color>
+    <color name="avatar_text">#ffffff</color>
+    <color name="drawer_pressed">#f8f9fa</color>
+    <color name="logout_btn_bg">#ffffff</color>
+    <color name="logout_btn_text">#666666</color>
+    <color name="green_4CAF50">#4CAF50</color>
+</resources>

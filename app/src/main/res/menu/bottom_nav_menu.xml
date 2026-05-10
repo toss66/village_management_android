@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_member"
+        android:icon="@drawable/ic_member"
+        android:title="@string/tab_member" />
+    <item
+        android:id="@+id/nav_family"
+        android:icon="@drawable/ic_family"
+        android:title="@string/tab_family" />
+    <item
+        android:id="@+id/nav_main"
+        android:icon="@drawable/ic_main"
+        android:title="@string/tab_main" />
+    <item
+        android:id="@+id/nav_ownership"
+        android:icon="@drawable/ic_ownership"
+        android:title="@string/tab_ownership" />
+    <item
+        android:id="@+id/nav_user"
+        android:icon="@drawable/ic_user"
+        android:title="@string/tab_user" />
+</menu>
